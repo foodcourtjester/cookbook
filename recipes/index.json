@@ -1,5 +1,11 @@
 [
   {
+    "id": "thanksgiving/green-bean-casserole",
+    "title": "Green Bean Casserole",
+    "categories": ["thanksgiving", "vegetarian", "sauces"],
+    "img": "https://foodcourtjester.github.io/cookbook/images/green-bean-casserole.jpg"
+  },
+    {
     "id": "sauces/basic-hummus",
     "title": "Basic Hummus",
     "categories": ["sauces", "vegetarian"],
