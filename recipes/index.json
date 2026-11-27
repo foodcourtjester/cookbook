@@ -1,10 +1,4 @@
 [
-  {
-    "id": "thanksgiving/green-bean-casserole",
-    "title": "Green Bean Casserole",
-    "categories": ["thanksgiving", "vegetarian", "sauces"],
-    "img": "https://foodcourtjester.github.io/cookbook/images/green-bean-casserole.jpg"
-  },
     {
     "id": "sauces/basic-hummus",
     "title": "Basic Hummus",
@@ -100,6 +94,12 @@
     "title": "Mac and Cheese",
     "categories": ["sides", "vegetarian"],
     "img": "https://foodcourtjester.github.io/cookbook/images/mac-and-cheese.jpg"
+  },
+  {
+    "id": "thanksgiving/green-bean-casserole",
+    "title": "Green Bean Casserole",
+    "categories": ["thanksgiving", "vegetarian", "sides"],
+    "img": "https://foodcourtjester.github.io/cookbook/images/green-bean-casserole.jpg"
   },
   {
     "id": "dessert/brownies",
