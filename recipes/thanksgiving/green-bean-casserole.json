@@ -1,0 +1,31 @@
+{
+  "id": "green-bean-casserole",
+  "title": "Green Bean Casserole",
+  "footnote": "Jaime found this recipe on the internet, and it's a staple during Thanksgiving.",
+  "categories": ["thanksgiving", "vegetarian"],
+  "img": "images/green-bean-casserole.jpg",
+  "equipment": [
+    "Oven-safe 9x11 glass/ceramic baking dish",
+    "Cup measures and spoons",
+    "Cutting board"
+  ],
+  "ingredients": [
+    "1.5 Lbs fresh green beans, trimmed",
+    "1 10.5 oz can cream of mushroom soup",
+    "0.5 cup milk",
+    "1 tsp soy sauce",
+    "1/2 tsp black pepper",
+    "1/4 tsp seasoning salt",
+    "1.5 cups crispy fried onions, divided"
+  ],
+  "instructions": [
+    "Preheat oven to 350 F.",
+    "Add green beans to boiling water and cook until tender crisp, about 7-8 minutes.",
+    "Drain the greeb beans and combine with soup, milk, soy sauce, pepper salt, and 1 cup of the crispy onions.",
+    "Pour the mixture evenly into the baking dish.",
+    "Bake uncovered for 30-35 minutes, or until bubbly.",
+    "Remove from the oven and stir.",
+    "Top with the remaining onions and return to the oven for an additional 10 minutes, until the top is golden.",
+    "Remove from the oven, allow to cool and serve."
+  ]
+}
