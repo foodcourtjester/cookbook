@@ -1,9 +1,8 @@
 // Increment this version string (e.g. v1 -> v2) whenever you add new recipes
-const CACHE_NAME = 'cookbook-v1.797';
+const CACHE_NAME = 'cookbook-v1.798';
 
 const ASSETS_TO_CACHE = [
   './',
-  './index.html',
   './styles.css',
   './app.js',
   './manifest.json',
