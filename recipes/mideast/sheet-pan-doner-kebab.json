@@ -1,6 +1,7 @@
 {
   "id": "sheet-pan-doner-kebab",
   "title": "Sheet Pan Doner Kebab",
+  "footnote": "Adapted from an NYT recipe.",
   "categories": ["mideast", "lamb"],
   "img": "images/sheet-pan-doner-kebab.jpg",
   "equipment": [
